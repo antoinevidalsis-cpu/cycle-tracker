@@ -1,22 +1,11 @@
-HYBRID ATHLETE — Juin 2027
+HYBRID ATHLETE — REACHER 2027 · BLOC 1
+Version corrigée : 20 décembre 2026.
 
-CONTENU
-- index.html : application complète
-- manifest.webmanifest : installation sur écran d’accueil
-- service-worker.js : cache hors-ligne et mise à jour v4
-- icon.svg : icône de l’application
+Déploiement GitHub Pages :
+1. Décompresser cette archive.
+2. Envoyer le contenu du dossier à la racine du dépôt GitHub Pages (index.html à la racine).
+3. Commit / push.
+4. Sur iPhone, fermer l'ancienne application puis la rouvrir ; si l'ancienne version reste en cache, supprimer l'icône web et ajouter à nouveau le site à l'écran d'accueil après actualisation du site.
 
-UTILISATION LOCALE
-Ouvre index.html dans un navigateur. Les séances et bilans sont sauvegardés localement sur cet appareil et dans ce navigateur.
-
-PUBLICATION GITHUB PAGES
-1. Décompresse le dossier hybrid-athlete-juin-2027.
-2. Dépose les 4 fichiers du dossier à la racine du dépôt GitHub (ou dans le dossier publié).
-3. Dans Settings > Pages, choisis la branche et le dossier contenant index.html.
-4. Ouvre l’URL GitHub Pages sur l’iPhone puis utilise Partager > Sur l’écran d’accueil.
-
-DONNÉES
-Utilise « Exporter sauvegarde » régulièrement pour conserver une copie JSON de tes séances et bilans. La version 4 migre automatiquement les données locales de la version 3 sans supprimer l’ancienne clé. Une publication sur une nouvelle origine/domaine ne transfère pas automatiquement le stockage local du navigateur.
-
-PROGRESSION
-Le coach intégré est un moteur de règles transparent fondé sur les reps, le RIR, la douleur et la tolérance à J+1. Ce n’est pas un modèle d’IA générative. Une progression de charge n’est débloquée qu’après validation de la tolérance à J+1.
+Les données locales du bloc REACHER sont conservées via la même clé de stockage.
+Exporter régulièrement une sauvegarde JSON depuis l'application.
